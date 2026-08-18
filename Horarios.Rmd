@@ -1,0 +1,33 @@
+---
+title: "Horários de monitoria"
+author: "Est 106 - Estatística I"
+date: "2026-08-18"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Horários de Monitoria - 2026/II
+
+**MONITORA:** Renata Roque
+
+---
+
+## 📅 Tabela de Horários
+
+| Dia        | Horário         | Local |
+| :---       | :---            | :--- |
+| **Terça**  | 12h:10 – 13h:50 | CCE 402 |
+| **Quarta** | 12h:10 – 13h:50 | CCE 402 |
+| **Quinta** | 12h:10 – 13h:50 | CCE 402 |
+| **Quinta** | 18h – 20h       | Online |
+
+---
+
+## ⚠️ Avisos Importantes
+
+- **Atenção:** Na semana de revisão das provas **TODOS OS HORÁRIOS DE MONITORIA SERÃO DESTINADOS À REVISÃO**.
+- Será obrigatório apresentar documento com foto para realizar as provas.
+- **Link aula online:** [https://meet.google.com/tqr-ayyx-zjy](https://meet.google.com/tqr-ayyx-zjy)
